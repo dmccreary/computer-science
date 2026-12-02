@@ -1,7 +1,7 @@
 ---
 title: Class vs. Object Visual
 description: Interactive p5.js MicroSim for class vs. object visual.
-image: /sims/class-vs-object-diagram/class-vs-object-diagram.png
+image: sims/class-vs-object-diagram/class-vs-object-diagram.png
 og:image: /sims/class-vs-object-diagram/class-vs-object-diagram.png
 twitter:image: /sims/class-vs-object-diagram/class-vs-object-diagram.png
 social:

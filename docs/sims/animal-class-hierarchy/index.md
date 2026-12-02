@@ -1,7 +1,7 @@
 ---
 title: Animal Class Hierarchy
 description: Interactive p5.js MicroSim for animal class hierarchy.
-image: /sims/animal-class-hierarchy/animal-class-hierarchy.png
+image: sims/animal-class-hierarchy/animal-class-hierarchy.png
 og:image: /sims/animal-class-hierarchy/animal-class-hierarchy.png
 twitter:image: /sims/animal-class-hierarchy/animal-class-hierarchy.png
 social:

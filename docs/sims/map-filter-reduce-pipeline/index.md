@@ -1,7 +1,7 @@
 ---
 title: Map Filter Reduce Pipeline
 description: Interactive p5.js MicroSim for map filter reduce pipeline.
-image: /sims/map-filter-reduce-pipeline/map-filter-reduce-pipeline.png
+image: sims/map-filter-reduce-pipeline/map-filter-reduce-pipeline.png
 og:image: /sims/map-filter-reduce-pipeline/map-filter-reduce-pipeline.png
 twitter:image: /sims/map-filter-reduce-pipeline/map-filter-reduce-pipeline.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Queue Simulator
 description: Interactive p5.js MicroSim for queue simulator.
-image: /sims/queue-simulator/queue-simulator.png
+image: sims/queue-simulator/queue-simulator.png
 og:image: /sims/queue-simulator/queue-simulator.png
 twitter:image: /sims/queue-simulator/queue-simulator.png
 social:

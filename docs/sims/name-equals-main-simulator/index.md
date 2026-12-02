@@ -1,7 +1,7 @@
 ---
 title: Name Equals Main Simulator
 description: Interactive p5.js MicroSim for name equals main simulator.
-image: /sims/name-equals-main-simulator/name-equals-main-simulator.png
+image: sims/name-equals-main-simulator/name-equals-main-simulator.png
 og:image: /sims/name-equals-main-simulator/name-equals-main-simulator.png
 twitter:image: /sims/name-equals-main-simulator/name-equals-main-simulator.png
 social:

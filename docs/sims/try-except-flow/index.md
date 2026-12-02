@@ -1,7 +1,7 @@
 ---
 title: Try-Except-Finally Flow Chart
 description: Interactive p5.js MicroSim for try-except-finally flow chart.
-image: /sims/try-except-flow/try-except-flow.png
+image: sims/try-except-flow/try-except-flow.png
 og:image: /sims/try-except-flow/try-except-flow.png
 twitter:image: /sims/try-except-flow/try-except-flow.png
 social:

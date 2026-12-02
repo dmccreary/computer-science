@@ -1,7 +1,7 @@
 ---
 title: CSV File Structure
 description: Interactive p5.js MicroSim for csv file structure.
-image: /sims/csv-file-structure/csv-file-structure.png
+image: sims/csv-file-structure/csv-file-structure.png
 og:image: /sims/csv-file-structure/csv-file-structure.png
 twitter:image: /sims/csv-file-structure/csv-file-structure.png
 social:

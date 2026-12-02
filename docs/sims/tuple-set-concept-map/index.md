@@ -1,7 +1,7 @@
 ---
 title: Tuple and Set Concept Map
 description: Interactive p5.js concept map that helps students relate tuples, sets, frozensets, and lists through shared and distinct properties.
-image: /sims/tuple-set-concept-map/tuple-set-concept-map.png
+image: sims/tuple-set-concept-map/tuple-set-concept-map.png
 og:image: /sims/tuple-set-concept-map/tuple-set-concept-map.png
 twitter:image: /sims/tuple-set-concept-map/tuple-set-concept-map.png
 social:

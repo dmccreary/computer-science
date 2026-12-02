@@ -1,7 +1,7 @@
 ---
 title: File I/O Flow
 description: Interactive p5.js MicroSim for file i/o flow.
-image: /sims/file-io-flow/file-io-flow.png
+image: sims/file-io-flow/file-io-flow.png
 og:image: /sims/file-io-flow/file-io-flow.png
 twitter:image: /sims/file-io-flow/file-io-flow.png
 social:

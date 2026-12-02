@@ -76,9 +76,11 @@ Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+This site is built and deployed by GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main`, using
+[Zensical](https://zensical.org) (`zensical build --clean`), not
+`mkdocs gh-deploy`. `mkdocs build --strict` remains the authoritative local
+check for broken nav/links before pushing.
 
 ## Repository Structure
 

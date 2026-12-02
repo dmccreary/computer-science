@@ -1,7 +1,7 @@
 ---
 title: Function Pattern Gallery
 description: Interactive p5.js MicroSim for function pattern gallery.
-image: /sims/function-pattern-gallery/function-pattern-gallery.png
+image: sims/function-pattern-gallery/function-pattern-gallery.png
 og:image: /sims/function-pattern-gallery/function-pattern-gallery.png
 twitter:image: /sims/function-pattern-gallery/function-pattern-gallery.png
 social:

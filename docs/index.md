@@ -1,8 +1,10 @@
 ---
 title: "AP Computer Science with Python"
 description: A level 2.9 interactive intelligent textbook on AP computer science with Python
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
+social:
+    cards: false
 hide:
     - toc
 ---

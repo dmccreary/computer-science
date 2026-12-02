@@ -1,7 +1,7 @@
 ---
 title: Interactive Truth Table Builder
 description: Interactive p5.js MicroSim for interactive truth table builder.
-image: /sims/truth-table-builder/truth-table-builder.png
+image: sims/truth-table-builder/truth-table-builder.png
 og:image: /sims/truth-table-builder/truth-table-builder.png
 twitter:image: /sims/truth-table-builder/truth-table-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Dunder Methods Cheat Sheet
 description: Interactive p5.js MicroSim for dunder methods cheat sheet.
-image: /sims/dunder-methods-cheatsheet/dunder-methods-cheatsheet.png
+image: sims/dunder-methods-cheatsheet/dunder-methods-cheatsheet.png
 og:image: /sims/dunder-methods-cheatsheet/dunder-methods-cheatsheet.png
 twitter:image: /sims/dunder-methods-cheatsheet/dunder-methods-cheatsheet.png
 social:

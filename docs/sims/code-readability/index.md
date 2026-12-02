@@ -1,7 +1,7 @@
 ---
 title: Code Readability Comparison
 description: Interactive p5.js MicroSim for code readability comparison.
-image: /sims/code-readability/code-readability.png
+image: sims/code-readability/code-readability.png
 og:image: /sims/code-readability/code-readability.png
 twitter:image: /sims/code-readability/code-readability.png
 social:

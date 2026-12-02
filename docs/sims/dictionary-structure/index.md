@@ -1,7 +1,7 @@
 ---
 title: Dictionary Structure Visualizer
 description: Interactive p5.js MicroSim for dictionary structure visualizer.
-image: /sims/dictionary-structure/dictionary-structure.png
+image: sims/dictionary-structure/dictionary-structure.png
 og:image: /sims/dictionary-structure/dictionary-structure.png
 twitter:image: /sims/dictionary-structure/dictionary-structure.png
 social:

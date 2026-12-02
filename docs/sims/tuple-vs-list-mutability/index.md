@@ -1,7 +1,7 @@
 ---
 title: Tuple vs List Mutability
 description: Interactive p5.js MicroSim for tuple vs list mutability.
-image: /sims/tuple-vs-list-mutability/tuple-vs-list-mutability.png
+image: sims/tuple-vs-list-mutability/tuple-vs-list-mutability.png
 og:image: /sims/tuple-vs-list-mutability/tuple-vs-list-mutability.png
 twitter:image: /sims/tuple-vs-list-mutability/tuple-vs-list-mutability.png
 social:

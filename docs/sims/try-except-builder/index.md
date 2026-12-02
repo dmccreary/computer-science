@@ -1,7 +1,7 @@
 ---
 title: Try-Except Block Builder
 description: Interactive p5.js MicroSim for try-except block builder.
-image: /sims/try-except-builder/try-except-builder.png
+image: sims/try-except-builder/try-except-builder.png
 og:image: /sims/try-except-builder/try-except-builder.png
 twitter:image: /sims/try-except-builder/try-except-builder.png
 social:

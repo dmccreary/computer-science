@@ -1,7 +1,7 @@
 ---
 title: String Formatting Comparison
 description: Interactive p5.js MicroSim for string formatting comparison.
-image: /sims/string-formatting-comparison/string-formatting-comparison.png
+image: sims/string-formatting-comparison/string-formatting-comparison.png
 og:image: /sims/string-formatting-comparison/string-formatting-comparison.png
 twitter:image: /sims/string-formatting-comparison/string-formatting-comparison.png
 social:

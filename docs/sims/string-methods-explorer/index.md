@@ -1,7 +1,7 @@
 ---
 title: String Methods Explorer
 description: Interactive p5.js MicroSim for string methods explorer.
-image: /sims/string-methods-explorer/string-methods-explorer.png
+image: sims/string-methods-explorer/string-methods-explorer.png
 og:image: /sims/string-methods-explorer/string-methods-explorer.png
 twitter:image: /sims/string-methods-explorer/string-methods-explorer.png
 social:

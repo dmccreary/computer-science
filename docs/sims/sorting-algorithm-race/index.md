@@ -1,7 +1,7 @@
 ---
 title: Sorting Algorithm Race
 description: Interactive p5.js MicroSim for sorting algorithm race.
-image: /sims/sorting-algorithm-race/sorting-algorithm-race.png
+image: sims/sorting-algorithm-race/sorting-algorithm-race.png
 og:image: /sims/sorting-algorithm-race/sorting-algorithm-race.png
 twitter:image: /sims/sorting-algorithm-race/sorting-algorithm-race.png
 social:

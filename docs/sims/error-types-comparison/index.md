@@ -1,7 +1,7 @@
 ---
 title: Three Types of Errors
 description: Interactive p5.js MicroSim for three types of errors.
-image: /sims/error-types-comparison/error-types-comparison.png
+image: sims/error-types-comparison/error-types-comparison.png
 og:image: /sims/error-types-comparison/error-types-comparison.png
 twitter:image: /sims/error-types-comparison/error-types-comparison.png
 social:

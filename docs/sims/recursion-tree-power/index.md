@@ -1,7 +1,7 @@
 ---
 title: Recursion Tree for power(2, 8)
 description: Interactive p5.js MicroSim for recursion tree for power(2, 8).
-image: /sims/recursion-tree-power/recursion-tree-power.png
+image: sims/recursion-tree-power/recursion-tree-power.png
 og:image: /sims/recursion-tree-power/recursion-tree-power.png
 twitter:image: /sims/recursion-tree-power/recursion-tree-power.png
 social:

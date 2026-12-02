@@ -1,7 +1,7 @@
 ---
 title: List Indexing and Slicing Explorer
 description: Interactive p5.js MicroSim for list indexing and slicing explorer.
-image: /sims/list-index-slice-explorer/list-index-slice-explorer.png
+image: sims/list-index-slice-explorer/list-index-slice-explorer.png
 og:image: /sims/list-index-slice-explorer/list-index-slice-explorer.png
 twitter:image: /sims/list-index-slice-explorer/list-index-slice-explorer.png
 social:

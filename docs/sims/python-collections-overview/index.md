@@ -1,7 +1,7 @@
 ---
 title: Python Collections Overview
 description: Interactive p5.js 2x2 matrix that organizes list, tuple, set, and frozenset by ordered vs unordered and mutable vs immutable, with hover details, code examples, and a classification quiz.
-image: /sims/python-collections-overview/python-collections-overview.png
+image: sims/python-collections-overview/python-collections-overview.png
 og:image: /sims/python-collections-overview/python-collections-overview.png
 twitter:image: /sims/python-collections-overview/python-collections-overview.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Palindrome Checker
 description: Interactive p5.js MicroSim for palindrome checker.
-image: /sims/palindrome-checker/palindrome-checker.png
+image: sims/palindrome-checker/palindrome-checker.png
 og:image: /sims/palindrome-checker/palindrome-checker.png
 twitter:image: /sims/palindrome-checker/palindrome-checker.png
 social:

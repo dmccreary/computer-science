@@ -1,7 +1,7 @@
 ---
 title: Complexity Class Comparison Chart
 description: Interactive p5.js MicroSim for complexity class comparison chart.
-image: /sims/complexity-class-comparison-chart/complexity-class-comparison-chart.png
+image: sims/complexity-class-comparison-chart/complexity-class-comparison-chart.png
 og:image: /sims/complexity-class-comparison-chart/complexity-class-comparison-chart.png
 twitter:image: /sims/complexity-class-comparison-chart/complexity-class-comparison-chart.png
 social:

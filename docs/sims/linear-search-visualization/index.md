@@ -1,7 +1,7 @@
 ---
 title: Linear Search Step-by-Step
 description: Interactive p5.js MicroSim for linear search step-by-step.
-image: /sims/linear-search-visualization/linear-search-visualization.png
+image: sims/linear-search-visualization/linear-search-visualization.png
 og:image: /sims/linear-search-visualization/linear-search-visualization.png
 twitter:image: /sims/linear-search-visualization/linear-search-visualization.png
 social:

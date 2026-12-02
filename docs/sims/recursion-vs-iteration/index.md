@@ -1,7 +1,7 @@
 ---
 title: Recursion vs Iteration Side-by-Side
 description: Interactive p5.js MicroSim for recursion vs iteration side-by-side.
-image: /sims/recursion-vs-iteration/recursion-vs-iteration.png
+image: sims/recursion-vs-iteration/recursion-vs-iteration.png
 og:image: /sims/recursion-vs-iteration/recursion-vs-iteration.png
 twitter:image: /sims/recursion-vs-iteration/recursion-vs-iteration.png
 social:

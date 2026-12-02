@@ -1,7 +1,7 @@
 ---
 title: Modular Design Builder
 description: Interactive p5.js MicroSim for modular design builder.
-image: /sims/modular-design-builder/modular-design-builder.png
+image: sims/modular-design-builder/modular-design-builder.png
 og:image: /sims/modular-design-builder/modular-design-builder.png
 twitter:image: /sims/modular-design-builder/modular-design-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Shallow vs Deep Copy Visualizer
 description: Interactive p5.js MicroSim for shallow vs deep copy visualizer.
-image: /sims/shallow-vs-deep-copy/shallow-vs-deep-copy.png
+image: sims/shallow-vs-deep-copy/shallow-vs-deep-copy.png
 og:image: /sims/shallow-vs-deep-copy/shallow-vs-deep-copy.png
 twitter:image: /sims/shallow-vs-deep-copy/shallow-vs-deep-copy.png
 social:

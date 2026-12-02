@@ -1,7 +1,7 @@
 ---
 title: Shape Hierarchy with Abstract Base Class
 description: Interactive p5.js MicroSim for shape hierarchy with abstract base class.
-image: /sims/shape-abstract-hierarchy/shape-abstract-hierarchy.png
+image: sims/shape-abstract-hierarchy/shape-abstract-hierarchy.png
 og:image: /sims/shape-abstract-hierarchy/shape-abstract-hierarchy.png
 twitter:image: /sims/shape-abstract-hierarchy/shape-abstract-hierarchy.png
 social:

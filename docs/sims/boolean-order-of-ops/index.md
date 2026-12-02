@@ -1,7 +1,7 @@
 ---
 title: Order of Operations Visualizer
 description: Interactive p5.js MicroSim for order of operations visualizer.
-image: /sims/boolean-order-of-ops/boolean-order-of-ops.png
+image: sims/boolean-order-of-ops/boolean-order-of-ops.png
 og:image: /sims/boolean-order-of-ops/boolean-order-of-ops.png
 twitter:image: /sims/boolean-order-of-ops/boolean-order-of-ops.png
 social:

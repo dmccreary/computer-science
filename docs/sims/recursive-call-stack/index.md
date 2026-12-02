@@ -1,7 +1,7 @@
 ---
 title: Recursive Call Stack Visualizer
 description: Interactive p5.js MicroSim for recursive call stack visualizer.
-image: /sims/recursive-call-stack/recursive-call-stack.png
+image: sims/recursive-call-stack/recursive-call-stack.png
 og:image: /sims/recursive-call-stack/recursive-call-stack.png
 twitter:image: /sims/recursive-call-stack/recursive-call-stack.png
 social:

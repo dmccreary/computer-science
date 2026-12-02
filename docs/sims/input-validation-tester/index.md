@@ -1,7 +1,7 @@
 ---
 title: Input Validation Tester
 description: Interactive p5.js MicroSim for input validation tester.
-image: /sims/input-validation-tester/input-validation-tester.png
+image: sims/input-validation-tester/input-validation-tester.png
 og:image: /sims/input-validation-tester/input-validation-tester.png
 twitter:image: /sims/input-validation-tester/input-validation-tester.png
 social:

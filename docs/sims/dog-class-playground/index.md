@@ -1,7 +1,7 @@
 ---
 title: Dog Class Interactive Playground
 description: Interactive p5.js MicroSim for creating Dog objects and calling methods.
-image: /sims/dog-class-playground/dog-class-playground.png
+image: sims/dog-class-playground/dog-class-playground.png
 og:image: /sims/dog-class-playground/dog-class-playground.png
 twitter:image: /sims/dog-class-playground/dog-class-playground.png
 social:

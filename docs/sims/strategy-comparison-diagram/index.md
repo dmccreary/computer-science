@@ -1,7 +1,7 @@
 ---
 title: Strategy Comparison Diagram
 description: Interactive p5.js MicroSim for strategy comparison diagram.
-image: /sims/strategy-comparison-diagram/strategy-comparison-diagram.png
+image: sims/strategy-comparison-diagram/strategy-comparison-diagram.png
 og:image: /sims/strategy-comparison-diagram/strategy-comparison-diagram.png
 twitter:image: /sims/strategy-comparison-diagram/strategy-comparison-diagram.png
 social:

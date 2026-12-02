@@ -1,7 +1,7 @@
 ---
 title: Comparison Operator Explorer
 description: Interactive p5.js MicroSim for comparison operator explorer.
-image: /sims/comparison-operator-explorer/comparison-operator-explorer.png
+image: sims/comparison-operator-explorer/comparison-operator-explorer.png
 og:image: /sims/comparison-operator-explorer/comparison-operator-explorer.png
 twitter:image: /sims/comparison-operator-explorer/comparison-operator-explorer.png
 social:

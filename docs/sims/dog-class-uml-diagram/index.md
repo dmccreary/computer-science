@@ -1,7 +1,7 @@
 ---
 title: Dog Class Complete Structure
 description: Interactive p5.js MicroSim for dog class complete structure.
-image: /sims/dog-class-uml-diagram/dog-class-uml-diagram.png
+image: sims/dog-class-uml-diagram/dog-class-uml-diagram.png
 og:image: /sims/dog-class-uml-diagram/dog-class-uml-diagram.png
 twitter:image: /sims/dog-class-uml-diagram/dog-class-uml-diagram.png
 social:

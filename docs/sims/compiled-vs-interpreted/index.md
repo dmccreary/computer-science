@@ -1,7 +1,7 @@
 ---
 title: Compiled vs. Interpreted Languages
 description: Interactive p5.js MicroSim for compiled vs. interpreted languages.
-image: /sims/compiled-vs-interpreted/compiled-vs-interpreted.png
+image: sims/compiled-vs-interpreted/compiled-vs-interpreted.png
 og:image: /sims/compiled-vs-interpreted/compiled-vs-interpreted.png
 twitter:image: /sims/compiled-vs-interpreted/compiled-vs-interpreted.png
 social:

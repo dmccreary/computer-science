@@ -1,7 +1,7 @@
 ---
 title: Split and Join Visualizer
 description: Interactive p5.js MicroSim for split and join visualizer.
-image: /sims/split-join-visualizer/split-join-visualizer.png
+image: sims/split-join-visualizer/split-join-visualizer.png
 og:image: /sims/split-join-visualizer/split-join-visualizer.png
 twitter:image: /sims/split-join-visualizer/split-join-visualizer.png
 social:

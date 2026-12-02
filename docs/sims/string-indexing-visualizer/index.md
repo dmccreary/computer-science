@@ -1,7 +1,7 @@
 ---
 title: String Indexing Visualizer
 description: Interactive p5.js MicroSim for string indexing visualizer.
-image: /sims/string-indexing-visualizer/string-indexing-visualizer.png
+image: sims/string-indexing-visualizer/string-indexing-visualizer.png
 og:image: /sims/string-indexing-visualizer/string-indexing-visualizer.png
 twitter:image: /sims/string-indexing-visualizer/string-indexing-visualizer.png
 social:

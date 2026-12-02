@@ -1,7 +1,7 @@
 ---
 title: Music Library Class Diagram
 description: Interactive p5.js MicroSim for music library class diagram.
-image: /sims/music-library-diagram/music-library-diagram.png
+image: sims/music-library-diagram/music-library-diagram.png
 og:image: /sims/music-library-diagram/music-library-diagram.png
 twitter:image: /sims/music-library-diagram/music-library-diagram.png
 social:

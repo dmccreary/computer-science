@@ -1,7 +1,7 @@
 ---
 title: Python Best Practices Checklist
 description: Interactive p5.js MicroSim for python best practices checklist.
-image: /sims/python-best-practices/python-best-practices.png
+image: sims/python-best-practices/python-best-practices.png
 og:image: /sims/python-best-practices/python-best-practices.png
 twitter:image: /sims/python-best-practices/python-best-practices.png
 social:

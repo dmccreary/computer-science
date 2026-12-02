@@ -1,7 +1,7 @@
 ---
 title: List Aliasing Visualizer
 description: Interactive p5.js MicroSim for list aliasing visualizer.
-image: /sims/list-aliasing-visualizer/list-aliasing-visualizer.png
+image: sims/list-aliasing-visualizer/list-aliasing-visualizer.png
 og:image: /sims/list-aliasing-visualizer/list-aliasing-visualizer.png
 twitter:image: /sims/list-aliasing-visualizer/list-aliasing-visualizer.png
 social:

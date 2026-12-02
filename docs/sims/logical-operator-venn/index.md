@@ -1,7 +1,7 @@
 ---
 title: Logical Operator Venn Diagrams
 description: Interactive p5.js MicroSim for logical operator venn diagrams.
-image: /sims/logical-operator-venn/logical-operator-venn.png
+image: sims/logical-operator-venn/logical-operator-venn.png
 og:image: /sims/logical-operator-venn/logical-operator-venn.png
 twitter:image: /sims/logical-operator-venn/logical-operator-venn.png
 social:

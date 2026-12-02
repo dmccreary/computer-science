@@ -1,7 +1,7 @@
 ---
 title: File Format Decision Tree
 description: Interactive p5.js MicroSim for file format decision tree.
-image: /sims/file-format-decision/file-format-decision.png
+image: sims/file-format-decision/file-format-decision.png
 og:image: /sims/file-format-decision/file-format-decision.png
 twitter:image: /sims/file-format-decision/file-format-decision.png
 social:

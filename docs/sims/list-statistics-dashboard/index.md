@@ -1,7 +1,7 @@
 ---
 title: List Statistics Dashboard
 description: Interactive p5.js MicroSim for list statistics dashboard.
-image: /sims/list-statistics-dashboard/list-statistics-dashboard.png
+image: sims/list-statistics-dashboard/list-statistics-dashboard.png
 og:image: /sims/list-statistics-dashboard/list-statistics-dashboard.png
 twitter:image: /sims/list-statistics-dashboard/list-statistics-dashboard.png
 social:

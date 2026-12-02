@@ -1,7 +1,7 @@
 ---
 title: Which Debugging Strategy Should You Use?
 description: Interactive p5.js MicroSim for which debugging strategy should you use?.
-image: /sims/debugging-flowchart/debugging-flowchart.png
+image: sims/debugging-flowchart/debugging-flowchart.png
 og:image: /sims/debugging-flowchart/debugging-flowchart.png
 twitter:image: /sims/debugging-flowchart/debugging-flowchart.png
 social:

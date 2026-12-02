@@ -1,7 +1,7 @@
 ---
 title: Zip Function Visualizer
 description: Interactive p5.js MicroSim for zip function visualizer.
-image: /sims/zip-function-visualizer/zip-function-visualizer.png
+image: sims/zip-function-visualizer/zip-function-visualizer.png
 og:image: /sims/zip-function-visualizer/zip-function-visualizer.png
 twitter:image: /sims/zip-function-visualizer/zip-function-visualizer.png
 social:

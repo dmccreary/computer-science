@@ -1,7 +1,7 @@
 ---
 title: If-Elif-Else Flowchart
 description: Interactive p5.js MicroSim for if-elif-else flowchart.
-image: /sims/if-elif-else-flowchart/if-elif-else-flowchart.png
+image: sims/if-elif-else-flowchart/if-elif-else-flowchart.png
 og:image: /sims/if-elif-else-flowchart/if-elif-else-flowchart.png
 twitter:image: /sims/if-elif-else-flowchart/if-elif-else-flowchart.png
 social:

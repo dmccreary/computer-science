@@ -1,7 +1,7 @@
 ---
 title: Python REPL vs. Scripts
 description: Interactive p5.js MicroSim for python repl vs. scripts.
-image: /sims/repl-vs-scripts/repl-vs-scripts.png
+image: sims/repl-vs-scripts/repl-vs-scripts.png
 og:image: /sims/repl-vs-scripts/repl-vs-scripts.png
 twitter:image: /sims/repl-vs-scripts/repl-vs-scripts.png
 social:

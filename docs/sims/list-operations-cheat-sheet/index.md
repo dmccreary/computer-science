@@ -1,7 +1,7 @@
 ---
 title: List Operations Cheat Sheet
 description: Interactive p5.js MicroSim for list operations cheat sheet.
-image: /sims/list-operations-cheat-sheet/list-operations-cheat-sheet.png
+image: sims/list-operations-cheat-sheet/list-operations-cheat-sheet.png
 og:image: /sims/list-operations-cheat-sheet/list-operations-cheat-sheet.png
 twitter:image: /sims/list-operations-cheat-sheet/list-operations-cheat-sheet.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Range Function Explorer
 description: Interactive p5.js MicroSim for range function explorer.
-image: /sims/range-function-explorer/range-function-explorer.png
+image: sims/range-function-explorer/range-function-explorer.png
 og:image: /sims/range-function-explorer/range-function-explorer.png
 twitter:image: /sims/range-function-explorer/range-function-explorer.png
 social:

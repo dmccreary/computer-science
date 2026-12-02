@@ -1,7 +1,7 @@
 ---
 title: Python Data Types Overview
 description: Interactive p5.js MicroSim for python data types overview.
-image: /sims/python-data-types/python-data-types.png
+image: sims/python-data-types/python-data-types.png
 og:image: /sims/python-data-types/python-data-types.png
 twitter:image: /sims/python-data-types/python-data-types.png
 social:

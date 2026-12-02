@@ -1,7 +1,7 @@
 ---
 title: Arithmetic Operators Explorer
 description: Interactive p5.js MicroSim for arithmetic operators explorer.
-image: /sims/arithmetic-operators/arithmetic-operators.png
+image: sims/arithmetic-operators/arithmetic-operators.png
 og:image: /sims/arithmetic-operators/arithmetic-operators.png
 twitter:image: /sims/arithmetic-operators/arithmetic-operators.png
 social:

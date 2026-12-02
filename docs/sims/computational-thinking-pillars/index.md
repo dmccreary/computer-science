@@ -1,7 +1,7 @@
 ---
 title: Computational Thinking Pillars
 description: Interactive p5.js MicroSim for computational thinking pillars.
-image: /sims/computational-thinking-pillars/computational-thinking-pillars.png
+image: sims/computational-thinking-pillars/computational-thinking-pillars.png
 og:image: /sims/computational-thinking-pillars/computational-thinking-pillars.png
 twitter:image: /sims/computational-thinking-pillars/computational-thinking-pillars.png
 social:

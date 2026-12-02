@@ -1,7 +1,7 @@
 ---
 title: Collections Module Overview
 description: Interactive p5.js MicroSim for collections module overview.
-image: /sims/collections-overview/collections-overview.png
+image: sims/collections-overview/collections-overview.png
 og:image: /sims/collections-overview/collections-overview.png
 twitter:image: /sims/collections-overview/collections-overview.png
 social:

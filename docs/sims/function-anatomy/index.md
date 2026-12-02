@@ -1,7 +1,7 @@
 ---
 title: Function Anatomy
 description: Interactive p5.js MicroSim for function anatomy.
-image: /sims/function-anatomy/function-anatomy.png
+image: sims/function-anatomy/function-anatomy.png
 og:image: /sims/function-anatomy/function-anatomy.png
 twitter:image: /sims/function-anatomy/function-anatomy.png
 social:

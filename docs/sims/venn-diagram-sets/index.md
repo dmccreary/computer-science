@@ -1,7 +1,7 @@
 ---
 title: Set Operations with Venn Diagrams
 description: Interactive p5.js MicroSim for set operations with venn diagrams.
-image: /sims/venn-diagram-sets/venn-diagram-sets.png
+image: sims/venn-diagram-sets/venn-diagram-sets.png
 og:image: /sims/venn-diagram-sets/venn-diagram-sets.png
 twitter:image: /sims/venn-diagram-sets/venn-diagram-sets.png
 social:

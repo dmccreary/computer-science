@@ -1,7 +1,7 @@
 ---
 title: Dictionary Iteration Flowchart
 description: Interactive p5.js MicroSim for dictionary iteration flowchart.
-image: /sims/dictionary-iteration/dictionary-iteration.png
+image: sims/dictionary-iteration/dictionary-iteration.png
 og:image: /sims/dictionary-iteration/dictionary-iteration.png
 twitter:image: /sims/dictionary-iteration/dictionary-iteration.png
 social:

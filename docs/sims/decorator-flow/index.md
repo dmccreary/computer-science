@@ -1,7 +1,7 @@
 ---
 title: How Decorators Work
 description: Interactive p5.js MicroSim for how decorators work.
-image: /sims/decorator-flow/decorator-flow.png
+image: sims/decorator-flow/decorator-flow.png
 og:image: /sims/decorator-flow/decorator-flow.png
 twitter:image: /sims/decorator-flow/decorator-flow.png
 social:

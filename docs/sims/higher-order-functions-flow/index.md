@@ -1,7 +1,7 @@
 ---
 title: Higher-Order Functions Flow
 description: Interactive p5.js MicroSim for higher-order functions flow.
-image: /sims/higher-order-functions-flow/higher-order-functions-flow.png
+image: sims/higher-order-functions-flow/higher-order-functions-flow.png
 og:image: /sims/higher-order-functions-flow/higher-order-functions-flow.png
 twitter:image: /sims/higher-order-functions-flow/higher-order-functions-flow.png
 social:

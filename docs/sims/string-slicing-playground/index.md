@@ -1,7 +1,7 @@
 ---
 title: String Slicing Playground
 description: Interactive p5.js MicroSim for string slicing playground.
-image: /sims/string-slicing-playground/string-slicing-playground.png
+image: sims/string-slicing-playground/string-slicing-playground.png
 og:image: /sims/string-slicing-playground/string-slicing-playground.png
 twitter:image: /sims/string-slicing-playground/string-slicing-playground.png
 social:

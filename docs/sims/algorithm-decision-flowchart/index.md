@@ -1,7 +1,7 @@
 ---
 title: Choosing a Search or Sort Algorithm
 description: Interactive p5.js MicroSim for choosing a search or sort algorithm.
-image: /sims/algorithm-decision-flowchart/algorithm-decision-flowchart.png
+image: sims/algorithm-decision-flowchart/algorithm-decision-flowchart.png
 og:image: /sims/algorithm-decision-flowchart/algorithm-decision-flowchart.png
 twitter:image: /sims/algorithm-decision-flowchart/algorithm-decision-flowchart.png
 social:

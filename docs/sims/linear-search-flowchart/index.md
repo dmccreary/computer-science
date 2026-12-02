@@ -1,7 +1,7 @@
 ---
 title: Linear Search Flowchart
 description: Interactive p5.js MicroSim for linear search flowchart.
-image: /sims/linear-search-flowchart/linear-search-flowchart.png
+image: sims/linear-search-flowchart/linear-search-flowchart.png
 og:image: /sims/linear-search-flowchart/linear-search-flowchart.png
 twitter:image: /sims/linear-search-flowchart/linear-search-flowchart.png
 social:

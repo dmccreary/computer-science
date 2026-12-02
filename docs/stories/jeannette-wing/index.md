@@ -1,7 +1,7 @@
 ---
 title: The Thinking Revolution - Jeannette Wing's Computational Thinking
 description: A graphic-novel story of how one three-page paper by Jeannette Wing changed the way the world thinks about computer science education forever.
-image: /stories/jeannette-wing/cover.png
+image: stories/jeannette-wing/cover.png
 og:image: /stories/jeannette-wing/cover.png
 twitter:image: /stories/jeannette-wing/cover.png
 social:

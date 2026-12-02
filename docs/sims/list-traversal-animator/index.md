@@ -1,7 +1,7 @@
 ---
 title: List Traversal Animator
 description: Interactive p5.js MicroSim for list traversal animator.
-image: /sims/list-traversal-animator/list-traversal-animator.png
+image: sims/list-traversal-animator/list-traversal-animator.png
 og:image: /sims/list-traversal-animator/list-traversal-animator.png
 twitter:image: /sims/list-traversal-animator/list-traversal-animator.png
 social:

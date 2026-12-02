@@ -1,7 +1,7 @@
 ---
 title: With Statement vs Manual Close
 description: Interactive p5.js MicroSim for with statement vs manual close.
-image: /sims/with-vs-manual/with-vs-manual.png
+image: sims/with-vs-manual/with-vs-manual.png
 og:image: /sims/with-vs-manual/with-vs-manual.png
 twitter:image: /sims/with-vs-manual/with-vs-manual.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Dictionary Use Cases Infographic
 description: Interactive p5.js MicroSim for dictionary use cases infographic.
-image: /sims/dict-use-cases/dict-use-cases.png
+image: sims/dict-use-cases/dict-use-cases.png
 og:image: /sims/dict-use-cases/dict-use-cases.png
 twitter:image: /sims/dict-use-cases/dict-use-cases.png
 social:

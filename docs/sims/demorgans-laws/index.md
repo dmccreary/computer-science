@@ -1,7 +1,7 @@
 ---
 title: De Morgan's Laws Visualizer
 description: Interactive p5.js MicroSim for de morgan's laws visualizer.
-image: /sims/demorgans-laws/demorgans-laws.png
+image: sims/demorgans-laws/demorgans-laws.png
 og:image: /sims/demorgans-laws/demorgans-laws.png
 twitter:image: /sims/demorgans-laws/demorgans-laws.png
 social:

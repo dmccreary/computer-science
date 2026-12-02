@@ -1,7 +1,7 @@
 ---
 title: Python Exception Hierarchy
 description: Interactive p5.js MicroSim for python exception hierarchy.
-image: /sims/exception-hierarchy/exception-hierarchy.png
+image: sims/exception-hierarchy/exception-hierarchy.png
 og:image: /sims/exception-hierarchy/exception-hierarchy.png
 twitter:image: /sims/exception-hierarchy/exception-hierarchy.png
 social:

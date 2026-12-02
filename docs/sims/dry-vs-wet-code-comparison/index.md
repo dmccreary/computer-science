@@ -1,7 +1,7 @@
 ---
 title: DRY vs. WET Code Comparison
 description: Interactive p5.js MicroSim for dry vs. wet code comparison.
-image: /sims/dry-vs-wet-code-comparison/dry-vs-wet-code-comparison.png
+image: sims/dry-vs-wet-code-comparison/dry-vs-wet-code-comparison.png
 og:image: /sims/dry-vs-wet-code-comparison/dry-vs-wet-code-comparison.png
 twitter:image: /sims/dry-vs-wet-code-comparison/dry-vs-wet-code-comparison.png
 social:

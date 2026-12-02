@@ -1,7 +1,7 @@
 ---
 title: Binary Search Step-by-Step
 description: Interactive p5.js MicroSim for binary search step-by-step.
-image: /sims/binary-search-visualization/binary-search-visualization.png
+image: sims/binary-search-visualization/binary-search-visualization.png
 og:image: /sims/binary-search-visualization/binary-search-visualization.png
 twitter:image: /sims/binary-search-visualization/binary-search-visualization.png
 social:

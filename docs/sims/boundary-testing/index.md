@@ -1,7 +1,7 @@
 ---
 title: Boundary Testing Playground
 description: Interactive p5.js MicroSim for boundary testing playground.
-image: /sims/boundary-testing/boundary-testing.png
+image: sims/boundary-testing/boundary-testing.png
 og:image: /sims/boundary-testing/boundary-testing.png
 twitter:image: /sims/boundary-testing/boundary-testing.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: List Creation Visualizer
 description: Interactive p5.js MicroSim for list creation visualizer.
-image: /sims/list-creation-visualizer/list-creation-visualizer.png
+image: sims/list-creation-visualizer/list-creation-visualizer.png
 og:image: /sims/list-creation-visualizer/list-creation-visualizer.png
 twitter:image: /sims/list-creation-visualizer/list-creation-visualizer.png
 social:

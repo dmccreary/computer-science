@@ -1,7 +1,7 @@
 ---
 title: Symbol Character Quiz
 description: Interactive p5.js quiz MicroSim where students identify ASCII symbol characters by name.
-image: /sims/symbol-character-quiz/symbol-character-quiz.png
+image: sims/symbol-character-quiz/symbol-character-quiz.png
 og:image: /sims/symbol-character-quiz/symbol-character-quiz.png
 twitter:image: /sims/symbol-character-quiz/symbol-character-quiz.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: UML Class Diagram Builder
 description: Interactive p5.js MicroSim for uml class diagram builder.
-image: /sims/uml-class-diagram-builder/uml-class-diagram-builder.png
+image: sims/uml-class-diagram-builder/uml-class-diagram-builder.png
 og:image: /sims/uml-class-diagram-builder/uml-class-diagram-builder.png
 twitter:image: /sims/uml-class-diagram-builder/uml-class-diagram-builder.png
 social:

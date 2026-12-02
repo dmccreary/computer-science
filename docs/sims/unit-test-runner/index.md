@@ -1,7 +1,7 @@
 ---
 title: Unit Test Runner
 description: Interactive p5.js MicroSim for unit test runner.
-image: /sims/unit-test-runner/unit-test-runner.png
+image: sims/unit-test-runner/unit-test-runner.png
 og:image: /sims/unit-test-runner/unit-test-runner.png
 twitter:image: /sims/unit-test-runner/unit-test-runner.png
 social:

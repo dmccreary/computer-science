@@ -1,7 +1,7 @@
 ---
 title: Instance vs. Class Attributes
 description: Interactive p5.js MicroSim for instance vs. class attributes.
-image: /sims/instance-vs-class-attributes/instance-vs-class-attributes.png
+image: sims/instance-vs-class-attributes/instance-vs-class-attributes.png
 og:image: /sims/instance-vs-class-attributes/instance-vs-class-attributes.png
 twitter:image: /sims/instance-vs-class-attributes/instance-vs-class-attributes.png
 social:

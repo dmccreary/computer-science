@@ -1,7 +1,7 @@
 ---
 title: Inside a Computer
 description: Interactive p5.js MicroSim for inside a computer.
-image: /sims/inside-a-computer/inside-a-computer.png
+image: sims/inside-a-computer/inside-a-computer.png
 og:image: /sims/inside-a-computer/inside-a-computer.png
 twitter:image: /sims/inside-a-computer/inside-a-computer.png
 social:

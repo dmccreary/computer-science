@@ -1,7 +1,7 @@
 ---
 title: Arguments vs Parameters
 description: Interactive p5.js MicroSim for arguments vs parameters.
-image: /sims/args-vs-params/args-vs-params.png
+image: sims/args-vs-params/args-vs-params.png
 og:image: /sims/args-vs-params/args-vs-params.png
 twitter:image: /sims/args-vs-params/args-vs-params.png
 social:

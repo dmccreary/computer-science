@@ -1,7 +1,7 @@
 ---
 title: Nested Dictionary Explorer
 description: Interactive p5.js MicroSim for nested dictionary explorer.
-image: /sims/nested-dictionary/nested-dictionary.png
+image: sims/nested-dictionary/nested-dictionary.png
 og:image: /sims/nested-dictionary/nested-dictionary.png
 twitter:image: /sims/nested-dictionary/nested-dictionary.png
 social:

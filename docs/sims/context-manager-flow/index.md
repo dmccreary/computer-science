@@ -1,7 +1,7 @@
 ---
 title: Context Manager Flow
 description: Interactive p5.js MicroSim for context manager flow.
-image: /sims/context-manager-flow/context-manager-flow.png
+image: sims/context-manager-flow/context-manager-flow.png
 og:image: /sims/context-manager-flow/context-manager-flow.png
 twitter:image: /sims/context-manager-flow/context-manager-flow.png
 social:

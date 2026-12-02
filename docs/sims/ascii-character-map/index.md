@@ -1,7 +1,7 @@
 ---
 title: ASCII Character Map
 description: Interactive p5.js MicroSim for ascii character map.
-image: /sims/ascii-character-map/ascii-character-map.png
+image: sims/ascii-character-map/ascii-character-map.png
 og:image: /sims/ascii-character-map/ascii-character-map.png
 twitter:image: /sims/ascii-character-map/ascii-character-map.png
 social:

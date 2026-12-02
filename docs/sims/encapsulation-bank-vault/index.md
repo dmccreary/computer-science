@@ -1,7 +1,7 @@
 ---
 title: Encapsulation Bank Vault Analogy
 description: Interactive p5.js MicroSim for encapsulation bank vault analogy.
-image: /sims/encapsulation-bank-vault/encapsulation-bank-vault.png
+image: sims/encapsulation-bank-vault/encapsulation-bank-vault.png
 og:image: /sims/encapsulation-bank-vault/encapsulation-bank-vault.png
 twitter:image: /sims/encapsulation-bank-vault/encapsulation-bank-vault.png
 social:

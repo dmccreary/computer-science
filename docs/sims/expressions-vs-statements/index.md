@@ -1,7 +1,7 @@
 ---
 title: Expressions vs. Statements
 description: Interactive p5.js MicroSim for expressions vs. statements.
-image: /sims/expressions-vs-statements/expressions-vs-statements.png
+image: sims/expressions-vs-statements/expressions-vs-statements.png
 og:image: /sims/expressions-vs-statements/expressions-vs-statements.png
 twitter:image: /sims/expressions-vs-statements/expressions-vs-statements.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Nested List Grid Visualizer
 description: Interactive p5.js MicroSim for nested list grid visualizer.
-image: /sims/nested-list-grid/nested-list-grid.png
+image: sims/nested-list-grid/nested-list-grid.png
 og:image: /sims/nested-list-grid/nested-list-grid.png
 twitter:image: /sims/nested-list-grid/nested-list-grid.png
 social:

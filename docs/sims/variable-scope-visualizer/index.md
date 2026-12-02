@@ -1,7 +1,7 @@
 ---
 title: Variable Scope Visualizer
 description: Interactive p5.js MicroSim for variable scope visualizer.
-image: /sims/variable-scope-visualizer/variable-scope-visualizer.png
+image: sims/variable-scope-visualizer/variable-scope-visualizer.png
 og:image: /sims/variable-scope-visualizer/variable-scope-visualizer.png
 twitter:image: /sims/variable-scope-visualizer/variable-scope-visualizer.png
 social:

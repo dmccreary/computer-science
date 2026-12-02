@@ -1,7 +1,7 @@
 ---
 title: Read Methods Comparison
 description: Interactive p5.js MicroSim for read methods comparison.
-image: /sims/read-methods-comparison/read-methods-comparison.png
+image: sims/read-methods-comparison/read-methods-comparison.png
 og:image: /sims/read-methods-comparison/read-methods-comparison.png
 twitter:image: /sims/read-methods-comparison/read-methods-comparison.png
 social:

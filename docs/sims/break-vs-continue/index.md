@@ -1,7 +1,7 @@
 ---
 title: Break vs Continue Visualizer
 description: Interactive p5.js MicroSim for break vs continue visualizer.
-image: /sims/break-vs-continue/break-vs-continue.png
+image: sims/break-vs-continue/break-vs-continue.png
 og:image: /sims/break-vs-continue/break-vs-continue.png
 twitter:image: /sims/break-vs-continue/break-vs-continue.png
 social:

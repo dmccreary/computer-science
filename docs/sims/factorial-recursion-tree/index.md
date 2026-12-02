@@ -1,7 +1,7 @@
 ---
 title: Factorial Recursion Tree
 description: Interactive p5.js MicroSim for factorial recursion tree.
-image: /sims/factorial-recursion-tree/factorial-recursion-tree.png
+image: sims/factorial-recursion-tree/factorial-recursion-tree.png
 og:image: /sims/factorial-recursion-tree/factorial-recursion-tree.png
 twitter:image: /sims/factorial-recursion-tree/factorial-recursion-tree.png
 social:

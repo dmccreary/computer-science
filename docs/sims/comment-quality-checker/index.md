@@ -1,7 +1,7 @@
 ---
 title: Comment Quality Checker
 description: Interactive p5.js MicroSim for comment quality checker.
-image: /sims/comment-quality-checker/comment-quality-checker.png
+image: sims/comment-quality-checker/comment-quality-checker.png
 og:image: /sims/comment-quality-checker/comment-quality-checker.png
 twitter:image: /sims/comment-quality-checker/comment-quality-checker.png
 social:

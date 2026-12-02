@@ -1,7 +1,7 @@
 ---
 title: Operation Counting Walkthrough
 description: Interactive p5.js MicroSim for operation counting walkthrough.
-image: /sims/operation-counting-walkthrough/operation-counting-walkthrough.png
+image: sims/operation-counting-walkthrough/operation-counting-walkthrough.png
 og:image: /sims/operation-counting-walkthrough/operation-counting-walkthrough.png
 twitter:image: /sims/operation-counting-walkthrough/operation-counting-walkthrough.png
 social:

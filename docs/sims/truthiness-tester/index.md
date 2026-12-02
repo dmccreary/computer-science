@@ -1,7 +1,7 @@
 ---
 title: Truthiness Tester
 description: Interactive p5.js MicroSim for truthiness tester.
-image: /sims/truthiness-tester/truthiness-tester.png
+image: sims/truthiness-tester/truthiness-tester.png
 og:image: /sims/truthiness-tester/truthiness-tester.png
 twitter:image: /sims/truthiness-tester/truthiness-tester.png
 social:

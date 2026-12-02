@@ -1,7 +1,7 @@
 ---
 title: Polymorphism Playground
 description: Interactive p5.js MicroSim for polymorphism playground.
-image: /sims/polymorphism-playground/polymorphism-playground.png
+image: sims/polymorphism-playground/polymorphism-playground.png
 og:image: /sims/polymorphism-playground/polymorphism-playground.png
 twitter:image: /sims/polymorphism-playground/polymorphism-playground.png
 social:

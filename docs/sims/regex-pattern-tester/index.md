@@ -1,7 +1,7 @@
 ---
 title: Regex Pattern Tester
 description: Interactive p5.js MicroSim for regex pattern tester.
-image: /sims/regex-pattern-tester/regex-pattern-tester.png
+image: sims/regex-pattern-tester/regex-pattern-tester.png
 og:image: /sims/regex-pattern-tester/regex-pattern-tester.png
 twitter:image: /sims/regex-pattern-tester/regex-pattern-tester.png
 social:

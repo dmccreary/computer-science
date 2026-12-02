@@ -1,7 +1,7 @@
 ---
 title: Control Flow Patterns
 description: Interactive p5.js MicroSim for control flow patterns.
-image: /sims/control-flow-patterns/control-flow-patterns.png
+image: sims/control-flow-patterns/control-flow-patterns.png
 og:image: /sims/control-flow-patterns/control-flow-patterns.png
 twitter:image: /sims/control-flow-patterns/control-flow-patterns.png
 social:

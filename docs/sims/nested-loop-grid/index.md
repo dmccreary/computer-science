@@ -1,7 +1,7 @@
 ---
 title: Nested Loop Grid Visualizer
 description: Interactive p5.js MicroSim for nested loop grid visualizer.
-image: /sims/nested-loop-grid/nested-loop-grid.png
+image: sims/nested-loop-grid/nested-loop-grid.png
 og:image: /sims/nested-loop-grid/nested-loop-grid.png
 twitter:image: /sims/nested-loop-grid/nested-loop-grid.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Binary Number Explorer
 description: Interactive p5.js MicroSim for binary number explorer.
-image: /sims/binary-number-explorer/binary-number-explorer.png
+image: sims/binary-number-explorer/binary-number-explorer.png
 og:image: /sims/binary-number-explorer/binary-number-explorer.png
 twitter:image: /sims/binary-number-explorer/binary-number-explorer.png
 social:

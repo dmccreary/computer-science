@@ -1,7 +1,7 @@
 ---
 title: Counting and Grouping Patterns
 description: Interactive p5.js MicroSim for counting and grouping patterns.
-image: /sims/dict-patterns/dict-patterns.png
+image: sims/dict-patterns/dict-patterns.png
 og:image: /sims/dict-patterns/dict-patterns.png
 twitter:image: /sims/dict-patterns/dict-patterns.png
 social:

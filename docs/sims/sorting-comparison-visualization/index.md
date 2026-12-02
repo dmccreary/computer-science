@@ -1,7 +1,7 @@
 ---
-title: Algorithm Visualization: Sorting Comparison MicroSim
-description: Interactive p5.js MicroSim for algorithm visualization: sorting comparison microsim.
-image: /sims/sorting-comparison-visualization/sorting-comparison-visualization.png
+title: "Algorithm Visualization: Sorting Comparison MicroSim"
+description: "Interactive p5.js MicroSim for algorithm visualization: sorting comparison microsim."
+image: sims/sorting-comparison-visualization/sorting-comparison-visualization.png
 og:image: /sims/sorting-comparison-visualization/sorting-comparison-visualization.png
 twitter:image: /sims/sorting-comparison-visualization/sorting-comparison-visualization.png
 social:

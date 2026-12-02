@@ -1,7 +1,7 @@
 ---
 title: Git Workflow Visualizer
 description: Interactive p5.js MicroSim for git workflow visualizer.
-image: /sims/git-workflow-visualizer/git-workflow-visualizer.png
+image: sims/git-workflow-visualizer/git-workflow-visualizer.png
 og:image: /sims/git-workflow-visualizer/git-workflow-visualizer.png
 twitter:image: /sims/git-workflow-visualizer/git-workflow-visualizer.png
 social:

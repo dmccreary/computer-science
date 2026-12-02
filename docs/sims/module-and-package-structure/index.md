@@ -1,7 +1,7 @@
 ---
 title: Module and Package Structure
 description: Interactive p5.js MicroSim for module and package structure.
-image: /sims/module-and-package-structure/module-and-package-structure.png
+image: sims/module-and-package-structure/module-and-package-structure.png
 og:image: /sims/module-and-package-structure/module-and-package-structure.png
 twitter:image: /sims/module-and-package-structure/module-and-package-structure.png
 social:

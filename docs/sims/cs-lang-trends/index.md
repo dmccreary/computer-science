@@ -1,7 +1,7 @@
 ---
 title: Python vs Java Language Popularity
 description: Interactive line chart comparing the popularity of Python and Java from 2010-2025, showing how Python overtook Java as the dominant language in computer science education.
-image: /sims/cs-lang-trends/cs-lang-trends.png
+image: sims/cs-lang-trends/cs-lang-trends.png
 og:image: /sims/cs-lang-trends/cs-lang-trends.png
 twitter:image: /sims/cs-lang-trends/cs-lang-trends.png
 social:

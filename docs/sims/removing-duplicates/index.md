@@ -1,7 +1,7 @@
 ---
 title: Removing Duplicates with a Set
 description: Animated p5.js MicroSim that demonstrates how converting a list to a set removes duplicates, then converts back to a unique list.
-image: /sims/removing-duplicates/removing-duplicates.png
+image: sims/removing-duplicates/removing-duplicates.png
 og:image: /sims/removing-duplicates/removing-duplicates.png
 twitter:image: /sims/removing-duplicates/removing-duplicates.png
 social:

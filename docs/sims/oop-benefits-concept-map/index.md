@@ -1,7 +1,7 @@
 ---
 title: OOP Benefits Concept Map
 description: Interactive p5.js concept map showing the five key benefits of Object-Oriented Programming.
-image: /sims/oop-benefits-concept-map/oop-benefits-concept-map.png
+image: sims/oop-benefits-concept-map/oop-benefits-concept-map.png
 og:image: /sims/oop-benefits-concept-map/oop-benefits-concept-map.png
 twitter:image: /sims/oop-benefits-concept-map/oop-benefits-concept-map.png
 social:

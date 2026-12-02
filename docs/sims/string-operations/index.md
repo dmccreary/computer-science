@@ -1,7 +1,7 @@
 ---
 title: String Operations Playground
 description: Interactive p5.js MicroSim for string operations playground.
-image: /sims/string-operations/string-operations.png
+image: sims/string-operations/string-operations.png
 og:image: /sims/string-operations/string-operations.png
 twitter:image: /sims/string-operations/string-operations.png
 social:

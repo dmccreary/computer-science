@@ -1,7 +1,7 @@
 ---
 title: Exception Handling Simulator
 description: Interactive p5.js MicroSim for exception handling simulator.
-image: /sims/exception-handling-sim/exception-handling-sim.png
+image: sims/exception-handling-sim/exception-handling-sim.png
 og:image: /sims/exception-handling-sim/exception-handling-sim.png
 twitter:image: /sims/exception-handling-sim/exception-handling-sim.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: TDD Cycle
 description: Interactive p5.js MicroSim for tdd cycle.
-image: /sims/tdd-cycle/tdd-cycle.png
+image: sims/tdd-cycle/tdd-cycle.png
 og:image: /sims/tdd-cycle/tdd-cycle.png
 twitter:image: /sims/tdd-cycle/tdd-cycle.png
 social:

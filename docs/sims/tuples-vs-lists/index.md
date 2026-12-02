@@ -1,7 +1,7 @@
 ---
 title: Tuples vs Lists Decision Helper
 description: Interactive p5.js MicroSim for tuples vs lists decision helper.
-image: /sims/tuples-vs-lists/tuples-vs-lists.png
+image: sims/tuples-vs-lists/tuples-vs-lists.png
 og:image: /sims/tuples-vs-lists/tuples-vs-lists.png
 twitter:image: /sims/tuples-vs-lists/tuples-vs-lists.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Big-O Growth Rate Chart
 description: Interactive p5.js MicroSim for big-o growth rate chart.
-image: /sims/big-o-growth-chart/big-o-growth-chart.png
+image: sims/big-o-growth-chart/big-o-growth-chart.png
 og:image: /sims/big-o-growth-chart/big-o-growth-chart.png
 twitter:image: /sims/big-o-growth-chart/big-o-growth-chart.png
 social:

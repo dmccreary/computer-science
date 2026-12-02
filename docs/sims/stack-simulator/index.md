@@ -1,7 +1,7 @@
 ---
 title: Stack Simulator
 description: Interactive p5.js MicroSim for stack simulator.
-image: /sims/stack-simulator/stack-simulator.png
+image: sims/stack-simulator/stack-simulator.png
 og:image: /sims/stack-simulator/stack-simulator.png
 twitter:image: /sims/stack-simulator/stack-simulator.png
 social:

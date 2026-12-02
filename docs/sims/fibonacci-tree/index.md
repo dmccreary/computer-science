@@ -1,7 +1,7 @@
 ---
 title: Fibonacci Tree Visualization
 description: Interactive p5.js MicroSim for fibonacci tree visualization.
-image: /sims/fibonacci-tree/fibonacci-tree.png
+image: sims/fibonacci-tree/fibonacci-tree.jpg
 og:image: /sims/fibonacci-tree/fibonacci-tree.png
 twitter:image: /sims/fibonacci-tree/fibonacci-tree.png
 social:

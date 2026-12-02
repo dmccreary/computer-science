@@ -1,7 +1,7 @@
 ---
 title: Software Development Lifecycle
 description: Interactive p5.js MicroSim for software development lifecycle.
-image: /sims/software-development-lifecycle/software-development-lifecycle.png
+image: sims/software-development-lifecycle/software-development-lifecycle.png
 og:image: /sims/software-development-lifecycle/software-development-lifecycle.png
 twitter:image: /sims/software-development-lifecycle/software-development-lifecycle.png
 social:

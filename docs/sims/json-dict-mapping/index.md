@@ -1,7 +1,7 @@
 ---
 title: JSON to Dictionary Mapping
 description: Interactive p5.js MicroSim for json to dictionary mapping.
-image: /sims/json-dict-mapping/json-dict-mapping.png
+image: sims/json-dict-mapping/json-dict-mapping.png
 og:image: /sims/json-dict-mapping/json-dict-mapping.png
 twitter:image: /sims/json-dict-mapping/json-dict-mapping.png
 social:

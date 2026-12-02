@@ -1,7 +1,7 @@
 ---
 title: List Methods Playground
 description: Interactive p5.js MicroSim for list methods playground.
-image: /sims/list-methods-playground/list-methods-playground.png
+image: sims/list-methods-playground/list-methods-playground.png
 og:image: /sims/list-methods-playground/list-methods-playground.png
 twitter:image: /sims/list-methods-playground/list-methods-playground.png
 social:

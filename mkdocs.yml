@@ -208,14 +208,10 @@ nav:
     - Glossary Quality Report: learning-graph/glossary-quality-report.md
     - FAQ Quality Report: learning-graph/faq-quality-report.md
     - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
-    - Quiz Generation Report: learning-graph/quiz-generation-report.md
-    - Progress Report: learning-graph/progress.md
-    - Usage Limits: claude-usage-limits.md
     - Book Metrics: learning-graph/book-metrics.md
     - Chapter Metrics: learning-graph/chapter-metrics.md
     - Diagram Table: learning-graph/diagram-table.md
     - Diagram Details: learning-graph/diagram-details.md
-    - MicroSim Quality Report: learning-graph/microsim-quality-report.md
     - Mascot Guide: learning-graph/mascot-guide.md
 
   - Stories:
@@ -225,10 +221,13 @@ nav:
   - Prompts:
     - List of Prompts: prompts/index.md
     - Course Description: prompts/generate-course-description.md
- 
+    - FAQ Generation: prompts/faq-generation-codex.md
+    - Fix Iframe Absolute Reference: prompts/fix-iframe-absolute-reference.md
+    - MicroSim Generation: prompts/microsim-generation.md
+    - Monty Does Rubber Duck Testing: prompts/monty-does-rubber-duck-testing.md
+
   - Glossary: glossary.md
   - FAQ: faq.md
-  - References: references.md
   - License: license.md
   - Contact: contact.md
  
@@ -236,6 +235,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/monty-180.png
   favicon: img/favicon.ico
   palette:
@@ -257,8 +258,16 @@ theme:
 plugins:
   - search
   - social
-  - social_override
   - glightbox
+hooks:
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  **/TODO.txt
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/*linkedin-announcement*.md
+  **/*linked-in-announcement*.md
 markdown_extensions:
   - md_in_html
   - admonition

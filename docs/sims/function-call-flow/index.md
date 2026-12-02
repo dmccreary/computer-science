@@ -1,7 +1,7 @@
 ---
 title: Function Call Flow
 description: Interactive p5.js MicroSim for function call flow.
-image: /sims/function-call-flow/function-call-flow.png
+image: sims/function-call-flow/function-call-flow.png
 og:image: /sims/function-call-flow/function-call-flow.png
 twitter:image: /sims/function-call-flow/function-call-flow.png
 social:

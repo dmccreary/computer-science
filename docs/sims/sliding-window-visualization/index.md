@@ -1,7 +1,7 @@
 ---
 title: Sliding Window Visualization
 description: Interactive p5.js MicroSim for sliding window visualization.
-image: /sims/sliding-window-visualization/sliding-window-visualization.png
+image: sims/sliding-window-visualization/sliding-window-visualization.png
 og:image: /sims/sliding-window-visualization/sliding-window-visualization.png
 twitter:image: /sims/sliding-window-visualization/sliding-window-visualization.png
 social:

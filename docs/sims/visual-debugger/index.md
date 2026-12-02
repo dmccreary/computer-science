@@ -1,7 +1,7 @@
 ---
 title: Visual Debugger Simulator
 description: Interactive p5.js MicroSim for visual debugger simulator.
-image: /sims/visual-debugger/visual-debugger.png
+image: sims/visual-debugger/visual-debugger.png
 og:image: /sims/visual-debugger/visual-debugger.png
 twitter:image: /sims/visual-debugger/visual-debugger.png
 social:

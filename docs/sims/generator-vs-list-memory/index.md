@@ -1,7 +1,7 @@
 ---
 title: Generator vs List Memory
 description: Interactive p5.js MicroSim for generator vs list memory.
-image: /sims/generator-vs-list-memory/generator-vs-list-memory.png
+image: sims/generator-vs-list-memory/generator-vs-list-memory.png
 og:image: /sims/generator-vs-list-memory/generator-vs-list-memory.png
 twitter:image: /sims/generator-vs-list-memory/generator-vs-list-memory.png
 social:

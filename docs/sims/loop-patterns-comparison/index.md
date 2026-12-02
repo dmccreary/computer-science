@@ -1,7 +1,7 @@
 ---
 title: Loop Patterns Comparison
 description: Interactive p5.js MicroSim for loop patterns comparison.
-image: /sims/loop-patterns-comparison/loop-patterns-comparison.png
+image: sims/loop-patterns-comparison/loop-patterns-comparison.png
 og:image: /sims/loop-patterns-comparison/loop-patterns-comparison.png
 twitter:image: /sims/loop-patterns-comparison/loop-patterns-comparison.png
 social:

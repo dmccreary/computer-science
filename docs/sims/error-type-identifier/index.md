@@ -1,7 +1,7 @@
 ---
 title: Error Type Identifier
 description: Interactive p5.js MicroSim for error type identifier.
-image: /sims/error-type-identifier/error-type-identifier.png
+image: sims/error-type-identifier/error-type-identifier.png
 og:image: /sims/error-type-identifier/error-type-identifier.png
 twitter:image: /sims/error-type-identifier/error-type-identifier.png
 social:

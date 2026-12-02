@@ -1,7 +1,7 @@
 ---
 title: Dict vs List Lookup Performance
 description: Interactive p5.js MicroSim for dict vs list lookup performance.
-image: /sims/dict-vs-list/dict-vs-list.png
+image: sims/dict-vs-list/dict-vs-list.png
 og:image: /sims/dict-vs-list/dict-vs-list.png
 twitter:image: /sims/dict-vs-list/dict-vs-list.png
 social:
